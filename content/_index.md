@@ -4,7 +4,7 @@ featured_image = "/images/hero.webp"
 +++
 ## お知らせ  
 
-**サービスを一時停止します**  
+join: play.nucraft.club
 
 詳しくは[こちら]({{% ref "post/emergency-maintainance.md" %}})
 
