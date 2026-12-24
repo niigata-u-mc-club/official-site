@@ -6,6 +6,4 @@ featured_image = "/images/hero.webp"
 
 join: play.nucraft.club
 
-詳しくは[こちら]({{% ref "post/emergency-maintainance.md" %}})
-
 <!--This content is licensed under CC BY-SA 4.0-->
